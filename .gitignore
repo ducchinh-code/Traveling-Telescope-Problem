@@ -2,6 +2,9 @@
 /miniconda/
 /ttp/
 
+# Local report work files
+/work/
+
 # Python environments, caches, and build artifacts
 .venv/
 __pycache__/
