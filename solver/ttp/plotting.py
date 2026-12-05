@@ -11,7 +11,6 @@ import plotly.graph_objects as go
 import plotly.express as px
 import matplotlib.pyplot as plt
 import os
-import ttp.star as star
 import imageio
 import base64
 
@@ -93,9 +92,8 @@ def nightPlan(orderData, current_day, outputdir='plots'):
     fig.update_layout(xaxis_range=[0,600])
 
     if outputdir != '':
-        # Save as both a .html intereactive plot and a low-res png plot
-        fig.write_html(outputdir + "NightPlan_" + str(current_day) + ".html")
-        fig.write_image(outputdir + 'NightPlan_' + str(current_day) + ".png")
+        fig.write_html(os.path.join(outputdir, f"NightPlan_{current_day}.html"))
+        fig.write_image(os.path.join(outputdir, f"NightPlan_{current_day}.png"))
     return fig
 
 # Old imported code from kpfautoscheduler repo

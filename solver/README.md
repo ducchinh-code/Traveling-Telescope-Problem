@@ -17,7 +17,7 @@ conda create -n ttpsolver python=3.9
 conda activate ttpsolver
 ```
 
-With the environment active, install from the repository root.
+With the environment active, run this command from the directory containing this README.
 
 ```sh
 python -m pip install .
@@ -35,13 +35,17 @@ You can find a tutorial for using the package in the `/tutorial` directory. In t
 
 To run `ttpsolver`, we require an inputs file where the user specifies information about the logistics of the night (start and stop time to observations and the telescope to be used), as well as a file containing the table of targets and their observational strategy. Each target requires RA/Dec in hour angle/degrees, and an exposure time in seconds. Next each target's strategy is described by the number of exposures to take at each visit, the number of visits to make to the target and the minimum separation in time (hours) between visits to the same target. Lastly, each target requires a priority ranking from 1 to 10, with 10 being the highest priority.
 
-To run the pre-built tutorial, navigate to the '/bin' directory and run the following command:
+Run the bundled tutorial from the directory containing this README.
 
-```
-python runTTP.py -f ../tutorial/inputs.txt
+```sh
+python bin/runTTP.py
 ```
 
-The -f flag specifies the path and filename of the inputs file. Each time we execute runTTP.py, we must include this flag and file path/name. The software will automatically save all outputs of the run to the directory specified in the inputs file. In this case, we specify saving to a directory 'outputs/' which itself lives in the same directory as the inputs file.
+The script uses its bundled `tutorial/inputs.txt` by default and writes the reports to `tutorial/outputs/`. Use `-f` to select another inputs file. Relative `StarListFile` and `SavePath` entries are resolved from the directory containing the inputs file.
+
+```sh
+python bin/runTTP.py -f tutorial/inputs.txt
+```
 
 Feel free to play with this tutorial in changing the exposure times, the observational strategies, the priorities, and/or the time window to compute the optimal path (both in terms of calendar date and hour window within the night).
 

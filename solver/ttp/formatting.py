@@ -1,6 +1,6 @@
-import numpy as np
 import pandas as pd
-import star #ttp.star #for testing, use just star
+
+from . import star
 
 def theTTP(filename, observatory, nightstarts, nightends):
     """Read in a .csv file of targets and convert them to star objects
