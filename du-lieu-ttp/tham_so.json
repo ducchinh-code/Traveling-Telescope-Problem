@@ -1,0 +1,23 @@
+{
+  "night_start_utc": "2024-02-11T07:00:00Z",
+  "night_end_utc": "2024-02-11T14:00:00Z",
+  "telescope": "Keck I",
+  "site_latitude_deg": 19.826253534722223,
+  "site_longitude_deg_east": -155.4744762958333,
+  "site_elevation_m": 4159.6,
+  "normal_min_altitude_deg": 18,
+  "deck_min_altitude_deg": 33.3,
+  "deck_azimuth_limits_deg": [5.3, 146.2],
+  "max_altitude_deg": 84,
+  "azimuth_wrap_deg": 270,
+  "slew_rate_deg_per_s": 0.6,
+  "readout_between_exposures_s": 45,
+  "visibility_sample_s": 10,
+  "slew_sample_s": 60,
+  "slew_period_boundaries_s": [0, 8400, 16800, 25200],
+  "weather_scenario": {
+    "interruption_start_utc": "2024-02-11T09:30:00Z",
+    "restart_utc": "2024-02-11T10:15:00Z",
+    "restart_pointing_star_id": "TOI-1710"
+  }
+}

@@ -1,0 +1,19 @@
+# Local Conda installation and upstream Git checkout
+/miniconda/
+/ttp/
+
+# Python environments, caches, and build artifacts
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Generated tutorial reports
+**/tutorial/outputs/
+
+# Temporary files
+.DS_Store
+Thumbs.db
+~$*
